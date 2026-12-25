@@ -1,0 +1,69 @@
+instance,network,source,size,pickup_nodes,demand_nodes,commodities,vehicles,capacity,max_route_minutes,population,supply_over_need_min,supply_over_need_max,goods,unit
+brookings_K2_T240,brookings,S1,small,5,4,4,2,10000.0,240,22417,0.0169,0.0419,fruit and vegetables; protein foods; dairy; grains,lb
+brookings_K2_T300,brookings,S1,small,5,4,4,2,10000.0,300,22417,0.0169,0.0419,fruit and vegetables; protein foods; dairy; grains,lb
+adair_K1_T300,adair,S1,small,6,4,4,1,10000.0,300,14077,0.0235,0.0563,fruit and vegetables; protein foods; dairy; grains,lb
+adair_K2_T300,adair,S1,small,6,4,4,2,10000.0,300,14077,0.0235,0.0563,fruit and vegetables; protein foods; dairy; grains,lb
+adair_K3_T240,adair,S1,small,6,4,4,3,10000.0,240,14077,0.0235,0.0563,fruit and vegetables; protein foods; dairy; grains,lb
+orange_K1_T480,orange,S1,small,6,4,4,1,10000.0,480,22807,0.0190,0.0454,fruit and vegetables; protein foods; dairy; grains,lb
+orange_K2_T400,orange,S1,small,6,4,4,2,10000.0,400,22807,0.0190,0.0454,fruit and vegetables; protein foods; dairy; grains,lb
+orange_K3_T400,orange,S1,small,6,4,4,3,10000.0,400,22807,0.0190,0.0454,fruit and vegetables; protein foods; dairy; grains,lb
+camden_K1_T400,camden,S1,small,5,6,4,1,10000.0,400,30496,0.0115,0.0254,fruit and vegetables; protein foods; dairy; grains,lb
+camden_K1_T480,camden,S1,small,5,6,4,1,10000.0,480,30496,0.0115,0.0254,fruit and vegetables; protein foods; dairy; grains,lb
+camden_K2_T300,camden,S1,small,5,6,4,2,10000.0,300,30496,0.0115,0.0254,fruit and vegetables; protein foods; dairy; grains,lb
+camden_K3_T300,camden,S1,small,5,6,4,3,10000.0,300,30496,0.0115,0.0254,fruit and vegetables; protein foods; dairy; grains,lb
+watauga_K1_T300,watauga,S1,small,10,5,4,1,10000.0,300,27517,0.0106,0.0270,fruit and vegetables; protein foods; dairy; grains,lb
+watauga_K3_T300,watauga,S1,small,10,5,4,3,10000.0,300,27517,0.0106,0.0270,fruit and vegetables; protein foods; dairy; grains,lb
+lawrence_K3_T240,lawrence,S1,small,9,6,4,3,10000.0,240,30201,0.0078,0.0202,fruit and vegetables; protein foods; dairy; grains,lb
+houston3_K1_T300,houston3,S2,small,5,10,4,1,20000.0,300,27319,0.0223,0.3120,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+franklin_K1_T400,franklin,S1,medium,7,9,4,1,10000.0,400,37039,0.0112,0.0268,fruit and vegetables; protein foods; dairy; grains,lb
+franklin_K2_T240,franklin,S1,medium,7,9,4,2,10000.0,240,37039,0.0112,0.0268,fruit and vegetables; protein foods; dairy; grains,lb
+houston2_K2_T400,houston2,S2,medium,10,10,4,2,20000.0,400,27319,0.0720,0.3065,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+houston2_K3_T400,houston2,S2,medium,10,10,4,3,20000.0,400,27319,0.0720,0.3065,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+houston1_K2_T400,houston1,S2,medium,13,10,4,2,20000.0,400,27319,0.0449,0.1657,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+houston1_K3_T400,houston1,S2,medium,13,10,4,3,20000.0,400,27319,0.0449,0.1657,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+belknap_K2_T300,belknap,S1,medium,19,5,4,2,10000.0,300,51442,0.0059,0.0246,fruit and vegetables; protein foods; dairy; grains,lb
+belknap_K3_T300,belknap,S1,medium,19,5,4,3,10000.0,300,51442,0.0059,0.0246,fruit and vegetables; protein foods; dairy; grains,lb
+israel1_K1_T540,israel1,S2,medium,2,62,4,1,12000.0,540,32660,0.0103,0.0247,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+israel1_K2_T540,israel1,S2,medium,2,62,4,2,12000.0,540,32660,0.0103,0.0247,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+israel2_K2_T540,israel2,S2,medium,4,62,4,2,12000.0,540,32660,0.0061,0.0838,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+israel2_K3_T540,israel2,S2,medium,4,62,4,3,12000.0,540,32660,0.0061,0.0838,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+israel3_K2_T540,israel3,S2,medium,7,62,4,2,12000.0,540,32660,0.0060,0.1456,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+israel3_K4_T540,israel3,S2,medium,7,62,4,4,12000.0,540,32660,0.0060,0.1456,fruit and vegetables; protein foods; dairy; grains,weight unit of the source
+shanghai_K1_T600,shanghai,S3,medium,6,28,4,1,4000.0,600,21772,0.0953,0.2809,fruit; milk; aquatic products; pork,kg
+shanghai_K3_T240,shanghai,S3,medium,6,28,4,3,4000.0,240,21772,0.0953,0.2809,fruit; milk; aquatic products; pork,kg
+newport_K2_T240,newport,S1,medium,31,6,4,2,10000.0,240,67789,0.0029,0.0151,fruit and vegetables; protein foods; dairy; grains,lb
+newport_K3_T240,newport,S1,medium,31,6,4,3,10000.0,240,67789,0.0029,0.0151,fruit and vegetables; protein foods; dairy; grains,lb
+sullivan_K1_T480,sullivan,S1,medium,26,14,4,1,10000.0,480,104589,0.0028,0.0120,fruit and vegetables; protein foods; dairy; grains,lb
+sullivan_K3_T240,sullivan,S1,medium,26,14,4,3,10000.0,240,104589,0.0028,0.0120,fruit and vegetables; protein foods; dairy; grains,lb
+deschutes_K2_T480,deschutes,S1,medium,55,10,4,2,10000.0,480,158036,0.0025,0.0048,fruit and vegetables; protein foods; dairy; grains,lb
+deschutes_K3_T480,deschutes,S1,medium,55,10,4,3,10000.0,480,158036,0.0025,0.0048,fruit and vegetables; protein foods; dairy; grains,lb
+mclennan_K1_T480,mclennan,S1,medium,65,9,4,1,10000.0,480,166093,0.0022,0.0076,fruit and vegetables; protein foods; dairy; grains,lb
+mclennan_K3_T300,mclennan,S1,medium,65,9,4,3,10000.0,300,166093,0.0022,0.0076,fruit and vegetables; protein foods; dairy; grains,lb
+beijing1_K2_T780,beijing1,S4,medium,6,40,4,2,10000.0,780,67786,0.0953,0.2809,fruit; milk; aquatic products; pork,kg
+beijing1_K4_T780,beijing1,S4,medium,6,40,4,4,10000.0,780,67786,0.0953,0.2809,fruit; milk; aquatic products; pork,kg
+beijing2_K2_T480,beijing2,S5,medium,8,60,4,2,1200.0,480,6818,0.0953,0.2809,fruit; milk; aquatic products; pork,piece
+beijing2_K4_T480,beijing2,S5,medium,8,60,4,4,1200.0,480,6818,0.0953,0.2809,fruit; milk; aquatic products; pork,piece
+chittenden_K2_T480,chittenden,S1,large,73,21,4,2,10000.0,480,127760,0.0053,0.0175,fruit and vegetables; protein foods; dairy; grains,lb
+chittenden_K5_T240,chittenden,S1,large,73,21,4,5,10000.0,240,127760,0.0053,0.0175,fruit and vegetables; protein foods; dairy; grains,lb
+washington_K2_T480,washington,S1,large,137,21,4,2,10000.0,480,492039,0.0018,0.0047,fruit and vegetables; protein foods; dairy; grains,lb
+washington_K5_T240,washington,S1,large,137,21,4,5,10000.0,240,492039,0.0018,0.0047,fruit and vegetables; protein foods; dairy; grains,lb
+honolulu_K3_T480,honolulu,S1,large,150,16,4,3,10000.0,480,770356,0.0025,0.0073,fruit and vegetables; protein foods; dairy; grains,lb
+honolulu_K6_T480,honolulu,S1,large,150,16,4,6,10000.0,480,770356,0.0025,0.0073,fruit and vegetables; protein foods; dairy; grains,lb
+norfolk_K7_T480,norfolk,S1,large,161,34,4,7,10000.0,480,614414,0.0037,0.0405,fruit and vegetables; protein foods; dairy; grains,lb
+norfolk_K14_T480,norfolk,S1,large,161,34,4,14,10000.0,480,614414,0.0037,0.0405,fruit and vegetables; protein foods; dairy; grains,lb
+providence_K2_T480,providence,S1,large,150,67,4,2,10000.0,480,453953,0.0023,0.0129,fruit and vegetables; protein foods; dairy; grains,lb
+providence_K4_T480,providence,S1,large,150,67,4,4,10000.0,480,453953,0.0023,0.0129,fruit and vegetables; protein foods; dairy; grains,lb
+suffolk_K3_T480,suffolk,S1,large,151,72,4,3,10000.0,480,515657,0.0024,0.0162,fruit and vegetables; protein foods; dairy; grains,lb
+suffolk_K5_T480,suffolk,S1,large,151,72,4,5,10000.0,480,515657,0.0024,0.0162,fruit and vegetables; protein foods; dairy; grains,lb
+wayne_K4_T480,wayne,S1,large,154,90,4,4,10000.0,480,1068869,0.0029,0.0072,fruit and vegetables; protein foods; dairy; grains,lb
+wayne_K8_T480,wayne,S1,large,154,90,4,8,10000.0,480,1068869,0.0029,0.0072,fruit and vegetables; protein foods; dairy; grains,lb
+miami_K13_T480,miami,S1,large,162,103,4,13,10000.0,480,1759611,0.0046,0.0119,fruit and vegetables; protein foods; dairy; grains,lb
+miami_K25_T480,miami,S1,large,162,103,4,25,10000.0,480,1759611,0.0046,0.0119,fruit and vegetables; protein foods; dairy; grains,lb
+newyork_K4_T480,newyork,S1,large,150,122,4,4,10000.0,480,1130147,0.0021,0.0083,fruit and vegetables; protein foods; dairy; grains,lb
+newyork_K7_T480,newyork,S1,large,150,122,4,7,10000.0,480,1130147,0.0021,0.0083,fruit and vegetables; protein foods; dairy; grains,lb
+sandiego_K19_T480,sandiego,S1,large,176,196,4,19,10000.0,480,2453306,0.0051,0.0128,fruit and vegetables; protein foods; dairy; grains,lb
+sandiego_K39_T480,sandiego,S1,large,176,196,4,39,10000.0,480,2453306,0.0051,0.0128,fruit and vegetables; protein foods; dairy; grains,lb
+nantou_K10_T480,nantou,S6,large,89,51,2,10,26.25,480,508522,0.0822,0.1158,bottled water; meal boxes,"case of water, meal box"
+nantou_K20_T480,nantou,S6,large,89,51,2,20,26.25,480,508522,0.0822,0.1158,bottled water; meal boxes,"case of water, meal box"
+wenchuan_K15_T680,wenchuan,S7,large,83,132,2,15,50000.0,680,3474210,0.0864,0.0921,food; quilts,"portion, quilt"
+wenchuan_K30_T680,wenchuan,S7,large,83,132,2,30,50000.0,680,3474210,0.0864,0.0921,food; quilts,"portion, quilt"
