@@ -17,7 +17,7 @@ The set contains 82 instances on 40 networks: food banks in the United States an
 
 An instance name consists of the network, the number of vehicles `K` and the route limit `T` in minutes, for example `sandiego_K39_T480`. The file `instances.csv` lists the main data of all instances.
 
-The 14 instances of Hualien County and New Taipei City (`hualien1` to `hualien5`, `newtaipei1`, `newtaipei2`) were added on 26 December 2026. The files in `results/` and `solutions.zip` belong to the first release and cover the other 68 instances.
+The 14 instances of Hualien County and New Taipei City are `hualien1` to `hualien5`, `newtaipei1` and `newtaipei2`. Instances, solutions and results were last updated on 26 December 2026.
 
 ## Files
 
@@ -28,12 +28,11 @@ The 14 instances of Hualien County and New Taipei City (`hualien1` to `hualien5`
 | `sensitivity_instances.zip` | two networks with other numbers of vehicles and route limits | Figure 9 |
 | `solutions.zip` | best solution found by ALNS-PDLP for every instance | |
 | `results/cplex_full_model.csv` | complete model solved by CPLEX 22.1, at most 3600 s. The column `start` tells whether an initial plan was given. The gaps in the paper use the smaller of `upper_bound` and the weighted value of all supplies | Tables 4, 5, C3 and C7 |
-| `results/runs.csv` | every run of ALNS-PDLP, ALNS-CPLEX, ALNS-GPDLP and the large neighbourhood search (LNS) of the literature | Tables 4, 5, 7, C4 and C7 |
+| `results/runs.csv` | every run of ALNS-PDLP, ALNS-CPLEX and ALNS-GPDLP | Tables 4, 5, 7, C4 and C7 |
 | `results/progress.zip` | best objective value so far against time in every run of `runs.csv` and `runs_300s.csv`, one CSV file | Figure 8, times in Tables 4, 5 and 7 |
-| `results/allocation_times.csv` | solution times of the allocation problem on given routes | Table 6 |
+| `results/allocation_times.csv` | solution times of the allocation problem on the final routes of ALNS-PDLP | Table 6 |
 | `results/runs_300s.csv` | runs with a time limit of 300 s | Figure 8, Table C5 |
 | `results/runs_quantity_only.csv` | runs that maximise the weighted quantity only | Table 8 |
-| `results/runs_lns_same_start.csv` | runs of the LNS from the initial plan of ALNS-PDLP | Section 5.2 |
 | `results/allocations_total_fairness.csv` | allocations on the final routes of ALNS-PDLP when fairness is measured on the weighted total of all commodities; `objective` is still equation (2) | Section 5.4 |
 | `results/runs_sensitivity.csv` | runs on the sensitivity instances | Figure 9, Table C6 |
 | `check.py` | checks the solutions and recomputes the objective values | |
@@ -80,9 +79,11 @@ A JSON file with the objective value, the routes (lists of node ids without the 
 | `population_share_served` | share of the population whose demand node receives goods |
 | `mean_gini` | Gini coefficient of the quantity per person, averaged over the commodities |
 | `evaluations` | number of candidate route sets evaluated |
-| `evaluations_beyond_vrh` | evaluations not finished after the relaxed RH and V-RH methods, which were passed on to the improved PDLP method, CPLEX or GPDLP (not recorded for the LNS) |
+| `evaluations_iterated` | evaluations solved by the improved PDLP method, CPLEX or GPDLP. ALNS-PDLP settles the others with the V-RH method or its upper bound, the two other algorithms do not use V-RH |
+| `session` | `joint`: the three algorithms ran one after the other in one program for this instance and seed; `separate`: ALNS-PDLP and the two other algorithms ran in two sessions |
+| `iterations_needed` | 1 if the V-RH result did not reach the required accuracy (improved PDLP method), always 1 for CPLEX and GPDLP |
 
-The times were measured on an AMD Ryzen 7 7735H with 16 GB of memory under Windows 11, one thread per run.
+The times were measured on an AMD Ryzen 7 7735H with 16 GB of memory under Windows 11, one thread per run and at most five runs at a time. In `allocation_times.csv` one GPDLP solution stopped at the time limit of 40 s before it reached the required accuracy, the mean in Table 6 counts it with 40 s.
 
 ## Checking the solutions
 
@@ -103,7 +104,7 @@ Please cite the paper when you use the instances or the results, together with t
 
 本仓库公开论文《考虑公平分配的多商品取送货路径优化》的算例和计算结果。
 
-- **算例**　共82个，来自40个配送网络，包括食品银行、国内城市食品配送和救灾物资配送三类，其中花莲县和新北市的14个救灾算例（`hualien1` 至 `hualien5`、`newtaipei1`、`newtaipei2`）于2026年12月26日加入，数据来源和换算方法见 [SOURCES.md](SOURCES.md)。算例文件在 `instances.zip` 中，算例名称由网络名、车辆数 `K` 和最长时间 `T`（分钟）组成，基本数据汇总在 `instances.csv`，文件格式见上文 Instance format。
-- **结果**　`results/` 和 `solutions.zip` 为首次发布的内容，包括其余68个算例。`results/` 为各算法每次运行的结果，与论文图表的对应关系见上文 Files 一节的表格。`solutions.zip` 为 ALNS-PDLP 在每个算例上得到的最好方案。
+- **算例**　共82个，来自40个配送网络，包括食品银行、国内城市食品配送和救灾物资配送三类，数据来源和换算方法见 [SOURCES.md](SOURCES.md)。算例文件在 `instances.zip` 中，算例名称由网络名、车辆数 `K` 和最长时间 `T`（分钟）组成，基本数据汇总在 `instances.csv`，文件格式见上文 Instance format。
+- **结果**　`results/` 为各算法每次运行的结果，与论文图表的对应关系见上文 Files 一节的表格。`solutions.zip` 为 ALNS-PDLP 在每个算例上得到的最好方案。
 - **检验**　将 `instances.zip` 和 `solutions.zip` 解压到 `check.py` 所在的文件夹，运行 `python check.py` 可以检验方案是否满足全部约束，并重新计算目标值。
 - **引用**　使用本仓库的数据时，请引用本论文以及 [SOURCES.md](SOURCES.md) 中列出的原始资料。
