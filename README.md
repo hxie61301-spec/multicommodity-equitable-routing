@@ -13,9 +13,11 @@ Identical vehicles leave a depot, collect several commodities at pickup nodes an
 
 ## Instances
 
-The set contains 68 instances on 33 networks: food banks in the United States and Israel, food distribution in Shanghai and Beijing, and relief distribution after the 1999 Chi-Chi and the 2008 Wenchuan earthquakes. They have 9 to 372 pickup and demand nodes, 2 or 4 commodities and 1 to 39 vehicles. The origin of the data and the conversions are described in [SOURCES.md](SOURCES.md).
+The set contains 82 instances on 40 networks: food banks in the United States and Israel, food distribution in Shanghai and Beijing, relief distribution after the 1999 Chi-Chi and the 2008 Wenchuan earthquakes, and relief supplies and evacuation shelters of Hualien County and New Taipei City (Taiwan, China). They have 9 to 372 pickup and demand nodes, 2 or 4 commodities and 1 to 39 vehicles. The origin of the data and the conversions are described in [SOURCES.md](SOURCES.md).
 
 An instance name consists of the network, the number of vehicles `K` and the route limit `T` in minutes, for example `sandiego_K39_T480`. The file `instances.csv` lists the main data of all instances.
+
+The 14 instances of Hualien County and New Taipei City (`hualien1` to `hualien5`, `newtaipei1`, `newtaipei2`) were added on 26 December 2026. The files in `results/` and `solutions.zip` belong to the first release and cover the other 68 instances.
 
 ## Files
 
@@ -101,7 +103,7 @@ Please cite the paper when you use the instances or the results, together with t
 
 本仓库公开论文《考虑公平分配的多商品取送货路径优化》的算例和计算结果。
 
-- **算例**　共68个，来自33个配送网络，包括食品银行、国内城市食品配送和震后物资配送三类，数据来源和换算方法见 [SOURCES.md](SOURCES.md)。算例文件在 `instances.zip` 中，算例名称由网络名、车辆数 `K` 和最长时间 `T`（分钟）组成，基本数据汇总在 `instances.csv`，文件格式见上文 Instance format。
-- **结果**　`results/` 为各算法每次运行的结果，与论文图表的对应关系见上文 Files 一节的表格。`solutions.zip` 为 ALNS-PDLP 在每个算例上得到的最好方案。
+- **算例**　共82个，来自40个配送网络，包括食品银行、国内城市食品配送和救灾物资配送三类，其中花莲县和新北市的14个救灾算例（`hualien1` 至 `hualien5`、`newtaipei1`、`newtaipei2`）于2026年12月26日加入，数据来源和换算方法见 [SOURCES.md](SOURCES.md)。算例文件在 `instances.zip` 中，算例名称由网络名、车辆数 `K` 和最长时间 `T`（分钟）组成，基本数据汇总在 `instances.csv`，文件格式见上文 Instance format。
+- **结果**　`results/` 和 `solutions.zip` 为首次发布的内容，包括其余68个算例。`results/` 为各算法每次运行的结果，与论文图表的对应关系见上文 Files 一节的表格。`solutions.zip` 为 ALNS-PDLP 在每个算例上得到的最好方案。
 - **检验**　将 `instances.zip` 和 `solutions.zip` 解压到 `check.py` 所在的文件夹，运行 `python check.py` 可以检验方案是否满足全部约束，并重新计算目标值。
 - **引用**　使用本仓库的数据时，请引用本论文以及 [SOURCES.md](SOURCES.md) 中列出的原始资料。

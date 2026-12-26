@@ -67,3 +67,17 @@ nantou_K10_T480,nantou,S6,large,89,51,2,10,26.25,480,508522,0.0822,0.1158,bottle
 nantou_K20_T480,nantou,S6,large,89,51,2,20,26.25,480,508522,0.0822,0.1158,bottled water; meal boxes,"case of water, meal box"
 wenchuan_K15_T680,wenchuan,S7,large,83,132,2,15,50000.0,680,3474210,0.0864,0.0921,food; quilts,"portion, quilt"
 wenchuan_K30_T680,wenchuan,S7,large,83,132,2,30,50000.0,680,3474210,0.0864,0.0921,food; quilts,"portion, quilt"
+hualien1_K3_T240,hualien1,S8,medium,11,58,4,3,4.5045,240,8466,0.0071,0.0488,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien1_K5_T240,hualien1,S8,medium,11,58,4,5,4.5045,240,8466,0.0071,0.0488,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien2_K2_T300,hualien2,S8,medium,5,40,4,2,4.5045,300,3932,0.0254,0.0750,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien2_K4_T300,hualien2,S8,medium,5,40,4,4,4.5045,300,3932,0.0254,0.0750,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien3_K2_T480,hualien3,S8,medium,9,49,4,2,4.5045,480,2720,0.0066,0.2456,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien3_K4_T480,hualien3,S8,medium,9,49,4,4,4.5045,480,2720,0.0066,0.2456,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien4_K5_T480,hualien4,S8,large,25,100,4,5,4.5045,480,12548,0.0142,0.0943,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien4_K10_T480,hualien4,S8,large,25,100,4,10,4.5045,480,12548,0.0142,0.0943,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien5_K6_T480,hualien5,S8,large,25,180,4,6,4.5045,480,19258,0.0092,0.0614,sleeping bags; sleeping mats; blankets; folding beds,piece
+hualien5_K12_T480,hualien5,S8,large,25,180,4,12,4.5045,480,19258,0.0092,0.0614,sleeping bags; sleeping mats; blankets; folding beds,piece
+newtaipei1_K2_T240,newtaipei1,S8,medium,6,32,4,2,4.5045,240,10456,0.0092,0.0284,sleeping bags; sleeping mats; blankets; folding beds,piece
+newtaipei1_K4_T240,newtaipei1,S8,medium,6,32,4,4,4.5045,240,10456,0.0092,0.0284,sleeping bags; sleeping mats; blankets; folding beds,piece
+newtaipei2_K3_T240,newtaipei2,S8,medium,9,55,4,3,4.5045,240,32550,0.0029,0.0347,sleeping bags; sleeping mats; blankets; folding beds,piece
+newtaipei2_K5_T240,newtaipei2,S8,medium,9,55,4,5,4.5045,240,32550,0.0029,0.0347,sleeping bags; sleeping mats; blankets; folding beds,piece
