@@ -1,5 +1,25 @@
 # Multi-commodity pickup and delivery routing with equitable allocation
 
+> ## Current data: [benchmark-v2](benchmark-v2/)
+>
+> The current release contains **68 distinct instances on 25 networks** and **820 groups of fixed routes**. The population weights of the demand nodes and the candidate sites of the counties in the United States have been corrected. The folder holds input data only, results on these instances are not included yet.
+>
+> [Description](benchmark-v2/README.md) · [Instances](benchmark-v2/instances.zip) · [Index](benchmark-v2/instances.csv) · [Fixed routes](benchmark-v2/routes.jsonl) · [Checksums](benchmark-v2/SHA256SUMS)
+>
+> **The earlier 82 instances and their results in the root folder and in `results/` are kept for the record only. Do not combine them with the current data**, even where instance names look alike.
+>
+> ## 当前数据：[benchmark-v2](benchmark-v2/)
+>
+> 当前版本包含**68个不同算例、25个配送网络和820组固定路线**，已修正需求点的人口权重和美国县域的候选站点。该目录只包含输入数据，暂不包含这些算例的计算结果。
+>
+> [说明](benchmark-v2/README.md) · [算例](benchmark-v2/instances.zip) · [索引](benchmark-v2/instances.csv) · [固定路线](benchmark-v2/routes.jsonl) · [校验值](benchmark-v2/SHA256SUMS)
+>
+> **根目录和 `results/` 中的旧版82个算例及其结果仅用于历史追溯，不能与新版数据混用**，算例名称相近时也是如此。
+
+---
+
+**Everything below describes the earlier release of 82 instances. 以下内容均为旧版82个算例的说明。**
+
 Instances and results of the paper
 
 > 考虑公平分配的多商品取送货路径优化
